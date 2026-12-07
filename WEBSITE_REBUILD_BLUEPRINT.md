@@ -1,4 +1,4 @@
-# Master End-to-End Website Study, Brand Adaptation, Mobile Perfection & Live Deployment Playbook (v2.0)
+# Master End-to-End Website Study, Iterative Parity Refinement, Proactive Upgrades & Live Deployment Playbook (v2.1)
 
 > **How to use this file for ANY future project:**
 > You ONLY need to provide **2 things** together with this `.md` file:
@@ -26,8 +26,9 @@
 2. **Real Business Research First.** Search the web for the user's target business (address, branches, phone/WhatsApp, hours, services/academy, social presence, Google Maps coordinates) and integrate all verified real facts into the site. Clearly tell the user at the end which facts came from real search results vs which fields used clean placeholders (e.g., if printed prices/email weren't publicly listed).
 3. **100% Sitemap, Animation & Mouse-Hover Parity.** Replicate **every single page, dynamic subpage, modal, drawer, filter, search directory, accordion, map, form, `@keyframes`, `:hover` effect, pointer interaction, and scroll-driven CSS variable** from the reference site — zero placeholder dead links.
 4. **Desktop + Portrait-Mobile Art Direction.** Generate cohesive bespoke photography for **both desktop landscape AND mobile `3:4` portrait heroes/key cards** so mobile phones never slice faces or overlay text across eyes.
-5. **Zero-Warning Build + 4-Viewport Live Chrome QA.** Verify in Chrome at **`375×812` (compact phone)**, **`390×844` (standard phone)**, **`768×1024` (tablet)**, and **`1440×900` (desktop)** — fixing 100% of P0/P1/P2 visual, layout, accessibility, and motion gaps before shipping.
-6. **Full Delivery Pipeline.** Initialize Git with clean `.gitignore`, create a GitHub repository, push to `main`, deploy to Vercel Production, and verify the live `.vercel.app` URL returns **HTTP 200** with **0 console errors**.
+5. **Iterative Reference Re-Study Loop (Zero-Gap Parity).** Do NOT study the reference site only once at the beginning. After building the new site, **repeatedly re-open and re-study the live reference website side-by-side** against the built site (Layout, Visual Polish, Exact CSS/JS Animations & Mouse Hovers, and Mobile `375px`/`390px`/`768px`) across multiple audit-and-fix passes until **zero parity gaps or UI bugs remain**.
+6. **Proactive "Better-Than-Reference" Upgrades.** Beyond matching 100% of the reference site, proactively evaluate what genuine UX, visual, accessibility, or business-specific upgrades (e.g., an elevated color palette, bespoke `3:4` mobile portrait heroes, dedicated pages for extra business offerings found via Google search like an Academy/Courses page, custom editorial `404`, Back-to-Top, WCAG `40px+` touch targets, OpenGraph social cards) will make the new website **even stronger than the reference** — without adding clutter or breaking visual elegance.
+7. **Full Delivery Pipeline.** Initialize Git with clean `.gitignore`, create a GitHub repository, push to `main`, deploy to Vercel Production, and verify the live `.vercel.app` URL returns **HTTP 200** with **0 console errors**.
 
 ---
 
@@ -133,15 +134,33 @@ Apply ALL 15 proven safeguards on the first pass so zero subtle UI bugs ever app
 
 ---
 
-## 6. Phase 5 — Mandatory 4-Viewport Live Chrome QA Protocol
+## 5B. Proactive "Better-Than-Reference" Value-Add Upgrades
 
-1. **Zero-Warning Production Build:** Run `npm run build` and verify **0 TypeScript errors, 0 ESLint errors, 0 Next.js metadata warnings**, and all static/SSG routes built cleanly.
-2. **Start Fresh Production Server** on `http://localhost:3000`.
-3. **Pass 1 — Forensic Chrome Inspection Across 4 Viewports (`1440×900`, `768×1024`, `390×844`, `375×812`):**
-   - Compare Homepage + every inner page side-by-side against the reference site.
-   - Verify live CSS/DOM motion: Ken Burns running, `--hp` updating on scroll, `--ip` zooming + tightening `letter-spacing` through pinned stage, `.wipe.in` curtains unfolding, magnetic button `style.translate`, diagonal sheen `::after`, 3D tilt `style.transform`, parent-hover pill inversions, glowing scroll progress bar, and animated modals.
-   - Verify `375×812` mobile perfection: portrait mobile heroes actually visible (not covered by desktop images!), zero face slicing, zero scrollbars/clipped pills, zero overlapping modal controls, zero dangling middots, zero truncated placeholders, zero horizontal overflow, zero broken images, zero 404s, zero console errors, unique `<title>` on every route.
-4. **Pass 2 — Fix Every P0/P1/P2 Finding, Rebuild & Re-Verify 100% PASS.**
+While preserving 100% of the reference site's architectural elegance and animation fluidity, proactively think like a **Principal Product Designer & Frontend Engineer** and add high-impact improvements whenever they genuinely elevate the target business:
+
+1. **Business-Specific Offerings Discovered in Search:** If Google/web research reveals a major pillar of the target business that the reference site did NOT have (for example, a **Beauty Academy / Training Courses** `/academy`, **Online Menu / Packages**, **Awards & Reviews Showcase**, or **Multi-Studio Comparison**), proactively design and integrate it seamlessly using the exact same luxury design system (matching typography, arches, motion primitives, and booking/enquiry flow) — or highlight it cleanly in the navigation and homepage!
+2. **Elevated Palette & Visual Cohesion:** If the reference site's colors feel dated or clash with the new business's niche, upgrade to a richer, timeless editorial palette that harmonizes with the bespoke photography, SVG logo, favicon, scrollbars, and dark scrims.
+3. **Superior Mobile Experience:** Go beyond the reference site on mobile by generating bespoke `3:4` portrait mobile heroes, stacking video/film lightboxes cleanly on `< sm`, ensuring `40px+` tap targets everywhere, adding `Escape` keyboard close on drawers/modals, and ensuring `768px` tablet uses balanced 2-column grids.
+4. **Conversion & Micro-Craft Polish:** Pre-fill WhatsApp messages with the exact selected service/branch/offer, render final counter numbers in SSR HTML before scroll count-up, add subtle Scroll-to-Top (`↑`), brand `::selection`, `:focus-visible` accessibility rings, custom `not-found.tsx`, and complete OpenGraph + Twitter social sharing previews.
+5. **Restraint Guardrail:** Only add enhancements that genuinely help real customers or elevate visual polish. **Never** add gimmicky popups, cluttered badges, distracting stock widgets, or extra noise that dilutes the luxury editorial minimalism.
+
+---
+
+## 6. Phase 5 — Mandatory Iterative Reference Re-Study & 4-Viewport Live Chrome QA Loop
+
+Never treat the first build as finished. Execute a **multi-pass iterative re-study loop** directly comparing the live Reference URL against `http://localhost:3000`:
+
+1. **Zero-Warning Production Build & Clean Server:** Run `npm run build` (**0 TS errors, 0 ESLint errors, 0 metadata warnings**), kill any stale process on port `3000`, and start `npm run start -- -p 3000`.
+2. **Iterative Pass 1 — Visual, Layout & Content Side-by-Side Re-Study (`Reference URL` vs `localhost:3000`):**
+   - Re-open the live Reference URL side-by-side with `localhost:3000` in Chrome across Desktop (`1440×900`) and Mobile (`390×844`).
+   - Hunt for ANY missed section, asymmetric grid proportion, missing sub-header/footnote, button wrapping, metadata fallback, count inconsistency, or image crop difference. Fix all P0/P1/P2 findings and rebuild.
+3. **Iterative Pass 2 — Deep Code-Level Animation & Mouse-Hover Re-Study:**
+   - Re-inspect the Reference URL's live `style.css` / `site.js` AND actively hover/scroll on `localhost:3000` to verify **every single motion detail** works identically: Ken Burns zoom, floating halo, `--hp` hero scroll-out, `--ip` pinned stage zoom + vignette + `letter-spacing` compression, `.wipe.in` curtains, magnetic `style.translate`, diagonal sheen `::after`, 3D tilt `style.transform`, parent-hover child-CTA inversion, hairline hover wash, glowing scroll progress bar, and animated modals.
+   - If any animation feels weaker, slower, or delayed on hover (`transition-delay` bug!), re-study the exact reference CSS/JS formula, refine it, and rebuild.
+4. **Iterative Pass 3 — Exhaustive 4-Viewport Mobile & Tablet Audit (`375×812`, `390×844`, `768×1024`, `1440×900`):**
+   - Inspect **every single route** from top to bottom at `375×812` (compact phone catches wrapping/scrollbars that `390px` hides!), `390×844`, and `768×1024`.
+   - Confirm bespoke portrait mobile heroes are actually visible (not covered by desktop images), zero face slicing, zero scrollbars/clipped pills, zero overlapping modal controls, zero dangling middots, zero truncated placeholders, zero horizontal overflow, zero broken images, zero 404s, zero application console errors, and unique `<title>` on every route.
+5. **Final Re-Verification Gate:** After fixing the final pass's findings, rebuild and run one final live Chrome confirmation pass proving **100% PASS with zero regressions** before moving to GitHub & Vercel deployment!
 
 ---
 
@@ -168,15 +187,16 @@ Apply ALL 15 proven safeguards on the first pass so zero subtle UI bugs ever app
 Attach `WEBSITE_REBUILD_BLUEPRINT.md` in any new chat and send ONLY this:
 
 ```text
-Attached WEBSITE_REBUILD_BLUEPRINT.md (v2.0) eke thiyena complete 6-phase playbook eka 100% follow karala aluth website ekak develop karala live deploy karala denna:
+Attached WEBSITE_REBUILD_BLUEPRINT.md (v2.1) eke thiyena complete end-to-end playbook eka 100% follow karala aluth website ekak develop karala live deploy karala denna:
 
 - Reference Website URL: <PASTE_REFERENCE_URL_HERE>
 - New Business Name & Location: <YOUR_BUSINESS_NAME_AND_CITY>
 - Extra Business Details / Preferences (Optional): <ANY_SPECIFIC_SERVICES_COURSES_OR_COLOR_PREFERENCE>
 
-Reference site eke every page, exact CSS & JS animations, mouse hover effects, saha scroll choreography study karala,
-aluth business eke real Google search details & elevated luxury color theme ekak add karala,
-desktop + portrait-mobile (3:4) bespoke images generate karala,
-375px / 390px / 768px / 1440px live Chrome QA verify karala zero UI issues ekka,
-GitHub repo ekak create karala push karala, Vercel eke live deploy karala final live URL eka denna.
+Instructions:
+1. Reference site eke every page, exact CSS & JS animations, mouse hover effects, saha scroll choreography study karanna.
+2. Aluth business eke real Google search details integrate karala, niche ekata galapena elevated luxury color theme ekak saha desktop + portrait-mobile (3:4) bespoke images generate karanna.
+3. Build karata passe, reference site eka NAWATHA NAWATHA side-by-side re-study karala (layout, animations, hovers, saha 375px / 390px / 768px / 1440px mobile/tablet viewports) thiyena hama adupaduwakma iterative passes walin 100% fix karanna.
+4. Reference site ekata wada aluth website eka thawath hoda karanna genuine value-add UX/feature improvements thiyenawanm (e.g., business-specific pages, micro-craft polish, accessibility, custom 404, OG previews) ewath clean widiyata add karanna.
+5. Zero warnings & zero UI issues confirm karala, GitHub repo ekak create karala push karala, Vercel eke live deploy karala final live URL eka denna.
 ```
