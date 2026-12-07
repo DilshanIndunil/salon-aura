@@ -68,7 +68,7 @@ export default function BlogArchivePage() {
       </section>
 
       {/* 2. 3-Column Editorial Article Grid */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-[var(--primary-bg)]">
         <div className="wrap grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {articles.map((article, idx) => (
             <Reveal key={article.slug} delayMs={(idx % 3) * 80}>

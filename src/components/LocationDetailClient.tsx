@@ -97,7 +97,7 @@ export function LocationDetailClient({ location, nearby }: Props) {
       </section>
 
       {/* 2. Split VISIT US Section + Top-Arched Embedded Map */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-[var(--primary-bg)]">
         <div className="wrap grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
             <Reveal>
@@ -253,7 +253,7 @@ export function LocationDetailClient({ location, nearby }: Props) {
       </section>
 
       {/* 4. 3 Nearest Neighboring Salons */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-[var(--primary-bg)]">
         <div className="wrap">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>

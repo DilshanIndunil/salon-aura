@@ -138,7 +138,7 @@ export default function HomePage() {
       {/* =========================================================
           3. BEAUTY MOOD CATEGORY BENTO GRID
          ========================================================= */}
-      <section id="beauty-mood" className="py-20 sm:py-24 bg-white">
+      <section id="beauty-mood" className="py-20 sm:py-24 bg-[var(--primary-bg)]">
         <div className="wrap">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div>
@@ -657,7 +657,7 @@ export default function HomePage() {
       {/* =========================================================
           9. LOCATIONS CALLOUT BAND (WHITE)
          ========================================================= */}
-      <section className="py-20 sm:py-24 bg-white border-b border-[var(--line)]">
+      <section className="py-20 sm:py-24 bg-[var(--primary-bg)] border-b border-[var(--line)]">
         <div className="wrap flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <div>
             <Reveal>
@@ -725,7 +725,7 @@ export default function HomePage() {
                   className="absolute inset-0 pointer-events-none"
                   style={{
                     background:
-                      "linear-gradient(180deg, #ffffff 55%, #f3e9dc 100%)",
+                      "linear-gradient(180deg, #ffffff 55%, #f8ebdd 100%)",
                   }}
                 />
                 <span

@@ -67,7 +67,7 @@ export default function ServicesPage() {
       </section>
 
       {/* 2. Balanced 12-Column 2 + 3 + 3 Service Category Bento Grid */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-[var(--primary-bg)]">
         <div className="wrap">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div>

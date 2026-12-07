@@ -108,7 +108,7 @@ export default function AcademyPage() {
       </section>
 
       {/* 2. Interactive Programmes Grid */}
-      <section id="courses" className="py-20 sm:py-26 bg-white">
+      <section id="courses" className="py-20 sm:py-26 bg-[var(--primary-bg)]">
         <div className="wrap">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div>
@@ -162,7 +162,7 @@ export default function AcademyPage() {
                   aria-hidden="true"
                   className="absolute inset-0 pointer-events-none"
                   style={{
-                    background: "linear-gradient(180deg, #ffffff 62%, #f5efe7 100%)",
+                    background: "linear-gradient(180deg, #ffffff 62%, #f8ebdd 100%)",
                   }}
                 />
                 <span
@@ -271,7 +271,7 @@ export default function AcademyPage() {
       </section>
 
       {/* 4. 4-Step Student Journey */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-[var(--primary-bg)]">
         <div className="wrap">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div>

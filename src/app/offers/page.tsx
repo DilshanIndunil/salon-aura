@@ -62,7 +62,7 @@ export default function OffersPage() {
       </section>
 
       {/* 2. Seasonal Offers Showcase */}
-      <section className="py-20 sm:py-26 bg-white">
+      <section className="py-20 sm:py-26 bg-[var(--primary-bg)]">
         <div className="wrap">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
             <div>

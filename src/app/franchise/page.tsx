@@ -158,7 +158,7 @@ function FranchiseFormInner() {
       </section>
 
       {/* 2. Three Editorial Split Photo Route Cards */}
-      <section id="paths" className="py-20 sm:py-26 bg-white">
+      <section id="paths" className="py-20 sm:py-26 bg-[var(--primary-bg)]">
         <div className="wrap">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
             <div>
@@ -236,7 +236,7 @@ function FranchiseFormInner() {
         <div
           className="lg:col-span-5 flex flex-col items-center justify-center p-14 sm:p-20 text-white relative overflow-hidden"
           style={{
-            background: "linear-gradient(130deg, #1e130f 0%, #4a2d22 100%)",
+            background: "linear-gradient(130deg, #2e160d 0%, #4a2618 100%)",
           }}
         >
           <BrandWatermark
@@ -280,7 +280,7 @@ function FranchiseFormInner() {
       </section>
 
       {/* 4. 4-Step Process Strip */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-[var(--primary-bg)]">
         <div className="wrap">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div>

@@ -127,7 +127,7 @@ export function CategoryPageTemplate({
       </section>
 
       {/* 2. Goal-Driven Discovery Split */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-[var(--primary-bg)]">
         <div className="wrap grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-6">
             <Reveal>

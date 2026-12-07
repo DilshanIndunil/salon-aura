@@ -8,8 +8,8 @@ interface BrandLogoProps {
 }
 
 export function BrandLogo({ variant = "purple", className = "" }: BrandLogoProps) {
-  const fill = variant === "light" ? "#FFFFFF" : "#3D241C";
-  const accent = variant === "light" ? "#E3C79E" : "#9E7342";
+  const fill = variant === "light" ? "#FFF8EF" : "#4A2618";
+  const accent = variant === "light" ? "#D99532" : "#C47A22";
 
   return (
     <span className={`inline-flex items-center gap-2.5 select-none ${className}`}>
@@ -24,7 +24,7 @@ export function BrandLogo({ variant = "purple", className = "" }: BrandLogoProps
         <path
           d="M20 4C11.163 4 4 11.163 4 20c0 6.1 3.42 11.4 8.45 14.1"
           stroke={accent}
-          strokeWidth="1.25"
+          strokeWidth="1.35"
           strokeLinecap="round"
         />
         <path
@@ -43,7 +43,7 @@ export function BrandLogo({ variant = "purple", className = "" }: BrandLogoProps
         <path
           d="M15.8 23.2C17.8 21.8 22.2 21.8 24.2 23.2"
           stroke={accent}
-          strokeWidth="1.35"
+          strokeWidth="1.4"
           strokeLinecap="round"
         />
         <path
@@ -58,7 +58,7 @@ export function BrandLogo({ variant = "purple", className = "" }: BrandLogoProps
             fontSize: "24px",
             letterSpacing: "0.08em",
             color: fill,
-            fontWeight: 400,
+            fontWeight: 500,
           }}
         >
           SALON AURA
@@ -88,7 +88,7 @@ export function BrandWatermark({
   className?: string;
 }) {
   const stroke =
-    tone === "dark" ? "rgba(227, 199, 158, 0.08)" : "rgba(158, 115, 66, 0.085)";
+    tone === "dark" ? "rgba(217, 149, 50, 0.11)" : "rgba(196, 122, 34, 0.1)";
 
   return (
     <svg
