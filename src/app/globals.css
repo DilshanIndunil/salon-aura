@@ -26,18 +26,22 @@
 @view-transition {
   navigation: auto;
 }
+
 ::view-transition-old(root) {
   animation: vtOut 0.35s cubic-bezier(0.4, 0, 1, 1) both;
 }
+
 ::view-transition-new(root) {
   animation: vtIn 0.6s var(--ease) both;
 }
+
 @keyframes vtOut {
   to {
     opacity: 0;
     transform: translateY(-12px);
   }
 }
+
 @keyframes vtIn {
   from {
     opacity: 0;
@@ -99,13 +103,16 @@
   ::-webkit-scrollbar {
     width: 8px;
   }
+
   ::-webkit-scrollbar-track {
     background: var(--warm);
   }
+
   ::-webkit-scrollbar-thumb {
     background: rgba(158, 115, 66, 0.36);
     border-radius: 999px;
   }
+
   ::-webkit-scrollbar-thumb:hover {
     background: var(--aub);
   }
@@ -145,10 +152,12 @@ input[type="search"]::-webkit-search-decoration {
    KEYFRAMES (EXACT NATURALS.LK CHOREOGRAPHY)
    ========================================================= */
 @keyframes beautyFloat {
+
   0%,
   100% {
     transform: translate3d(0, 0, 0);
   }
+
   50% {
     transform: translate3d(18px, -22px, 0);
   }
@@ -158,6 +167,7 @@ input[type="search"]::-webkit-search-decoration {
   from {
     scale: 1.16;
   }
+
   to {
     scale: 1;
   }
@@ -168,6 +178,7 @@ input[type="search"]::-webkit-search-decoration {
     opacity: 0;
     transform: translateY(22px);
   }
+
   to {
     opacity: 1;
     transform: none;
@@ -178,6 +189,7 @@ input[type="search"]::-webkit-search-decoration {
   from {
     transform: translateY(105%);
   }
+
   to {
     transform: none;
   }
@@ -188,10 +200,12 @@ input[type="search"]::-webkit-search-decoration {
     transform: scaleY(0);
     opacity: 1;
   }
+
   60% {
     transform: scaleY(1);
     opacity: 1;
   }
+
   100% {
     transform: scaleY(1);
     opacity: 0;
@@ -202,6 +216,7 @@ input[type="search"]::-webkit-search-decoration {
   0% {
     transform: translateX(0);
   }
+
   100% {
     transform: translateX(-50%);
   }
@@ -211,6 +226,7 @@ input[type="search"]::-webkit-search-decoration {
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
@@ -221,6 +237,7 @@ input[type="search"]::-webkit-search-decoration {
     opacity: 0;
     transform: translateY(24px) scale(0.98);
   }
+
   to {
     opacity: 1;
     transform: none;
@@ -560,6 +577,7 @@ input[type="search"]::-webkit-search-decoration {
     letter-spacing: 0.09em;
     gap: 6px;
   }
+
   .pill-btn-glass {
     padding: 8px 11px;
   }
@@ -697,8 +715,7 @@ input[type="search"]::-webkit-search-decoration {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(27, 18, 14, 0.94) 0%,
       rgba(38, 23, 18, 0.78) 32%,
       rgba(26, 17, 14, 0.28) 58%,
@@ -809,12 +826,10 @@ input[type="search"]::-webkit-search-decoration {
 .page-hero-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(28, 12, 27, 0.9) 0%,
-    rgba(22, 14, 21, 0.56) 52%,
-    rgba(22, 14, 21, 0.16) 100%
-  );
+  background: linear-gradient(90deg,
+      rgba(28, 12, 27, 0.9) 0%,
+      rgba(22, 14, 21, 0.56) 52%,
+      rgba(22, 14, 21, 0.16) 100%);
   pointer-events: none;
   z-index: 1;
 }
@@ -947,12 +962,10 @@ input[type="search"]::-webkit-search-decoration {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(
-      0deg,
+    linear-gradient(0deg,
       rgba(22, 11, 22, 0.9) 0%,
       rgba(26, 14, 26, 0.48) 46%,
-      rgba(21, 16, 21, 0.08) 100%
-    ),
+      rgba(21, 16, 21, 0.08) 100%),
     linear-gradient(120deg, rgba(41, 14, 39, 0.35) 0%, transparent 55%);
   pointer-events: none;
 }
@@ -1157,7 +1170,7 @@ input[type="search"]::-webkit-search-decoration {
 
 /* Crucial: zero stagger delay once hovered so card hovers feel instant! */
 .reveal.visible:hover,
-.reveal.visible > *:hover {
+.reveal.visible>*:hover {
   transition-delay: 0s !important;
 }
 
@@ -1232,8 +1245,7 @@ input[type="search"]::-webkit-search-decoration {
 
   .hero-scrim {
     background:
-      linear-gradient(
-        0deg,
+      linear-gradient(0deg,
         rgba(22, 14, 11, 0.96) 0%,
         rgba(38, 23, 18, 0.86) 44%,
         rgba(24, 15, 12, 0.14) 68%,
@@ -1248,8 +1260,7 @@ input[type="search"]::-webkit-search-decoration {
 
   .page-hero-scrim {
     background:
-      linear-gradient(
-        0deg,
+      linear-gradient(0deg,
         rgba(22, 14, 11, 0.94) 0%,
         rgba(38, 23, 18, 0.66) 52%,
         rgba(22, 14, 11, 0.16) 100%
@@ -1384,8 +1395,7 @@ input[type="search"]::-webkit-search-decoration {
 
   .hero-scrim {
     background:
-      linear-gradient(
-        0deg,
+      linear-gradient(0deg,
         rgba(22, 14, 11, 0.96) 0%,
         rgba(38, 23, 18, 0.86) 44%,
         rgba(24, 15, 12, 0.14) 68%,
@@ -1400,8 +1410,7 @@ input[type="search"]::-webkit-search-decoration {
 
   .page-hero-scrim {
     background:
-      linear-gradient(
-        0deg,
+      linear-gradient(0deg,
         rgba(22, 14, 11, 0.94) 0%,
         rgba(38, 23, 18, 0.66) 52%,
         rgba(22, 14, 11, 0.16) 100%
@@ -1476,6 +1485,7 @@ input[type="search"]::-webkit-search-decoration {
   html {
     scroll-behavior: auto;
   }
+
   .reveal,
   .split-line,
   .wipe,
@@ -1490,6 +1500,7 @@ input[type="search"]::-webkit-search-decoration {
     transition: none !important;
     animation: none !important;
   }
+
   .home-hero::before,
   .marquee-track,
   .hero-kenburns,
