@@ -1,14 +1,14 @@
-# Salon Aura — Kurunegala
+# Salon Aura
 
-A modern, luxury editorial website built for **Salon Aura — Kurunegala**, Sri Lanka's premier unisex salon, bridal sanctuary, and beauty academy. Crafted with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4** in an **Obsidian Espresso, Burnished Champagne Gold & Warm Silk Alabaster** aesthetic.
+A modern, luxury editorial website built for **Salon Aura**, Sri Lanka's premier unisex salon, bridal sanctuary, and beauty academy. Crafted with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4** in an **Obsidian Espresso, Burnished Champagne Gold & Warm Silk Alabaster** aesthetic.
 
 **Live Production Site:** [https://salon-aura-phi.vercel.app](https://salon-aura-phi.vercel.app/)
 
 ---
 
-## About Salon Aura — Kurunegala
+## About Salon Aura
 
-**Salon Aura** delivers calm luxury hair, skin, nail, body, men's grooming, and couture bridal artistry across Kurunegala and the Wayamba region — backed by published pricing, senior stylists, and hands-on academy training.
+**Salon Aura** delivers calm luxury hair, skin, nail, body, men's grooming, and couture bridal artistry across Wayamba region — backed by published pricing, senior stylists, and hands-on academy training.
 
 - **Salon AURA & Academy (Flagship — Negombo Road)**
   - **Address:** No. 89A, Negombo Road, Kurunegala, Sri Lanka
