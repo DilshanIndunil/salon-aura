@@ -1,188 +1,182 @@
-# Complete Website Study, Clone & Production Engineering Playbook
+# Master End-to-End Website Study, Brand Adaptation, Mobile Perfection & Live Deployment Playbook (v2.0)
 
-> **How to use this file:** Whenever you want an AI agent to study **any reference website** and build a **100% complete, animation-faithful, zero-UI-issue production web app** from scratch, attach this `.md` file together with your target website URL and fill in the quick brief below.
-
----
-
-## 0. Project Brief (Fill In When Starting a New Website)
-
-- **Reference Website URL:** `<PASTE_TARGET_URL_HERE>`
-- **New Brand Name:** `<YOUR_BRAND_NAME>` *(or keep same niche/structure with custom branding)*
-- **Business Location / Currency / Language:** `<e.g. Sri Lanka / LKR / English>`
-- **Contact Details (Optional — placeholder if blank):** Hotline / WhatsApp / Email / Socials
-- **Preferred Tech Stack:** `Next.js (App Router) + TypeScript + Tailwind CSS` *(default)*
-- **Target Workspace Folder:** `<CURRENT_WORKSPACE>`
+> **How to use this file for ANY future project:**
+> You ONLY need to provide **2 things** together with this `.md` file:
+> 1. **Reference Website URL** (the design/animation inspiration site)
+> 2. **Your New Business Details** (Business Name, City/Country, and any extra notes/services/colors you want)
+>
+> The AI agent will read this playbook and automatically handle **everything end-to-end**: deep visual + code-level animation extraction, real business web research, elevated luxury color theming, bespoke desktop + portrait-mobile imagery, full Next.js TypeScript development, 4-viewport Chrome QA (`375px` / `390px` / `768px` / `1440px`), GitHub repository creation & push, and live Vercel production deployment.
 
 ---
 
-## 1. Non-Negotiable Execution Rules for the AI Agent
+## 0. Minimal Input Brief (Fill In Only What You Have)
 
-1. **NEVER guess styles, layouts, or animations from screenshots alone.** Always inspect the live target website in a real browser AND extract exact CSS (`style.css` / computed styles) and JS (`site.js` / inline scripts) before writing code.
-2. **100% Sitemap & Feature Parity.** Build **every single page, dynamic subpage, modal, drawer, filter, search directory, accordion, map, form, and footer/legal link** present on the reference site. Zero placeholder "coming soon" dead links.
-3. **100% Motion & Hover Parity.** Extract and replicate **every `@keyframes`, `:hover` transition, pointer interaction, scroll-driven CSS variable, parallax factor, stagger timing, and modal/drawer transition** verbatim.
-4. **Bespoke Cohesive Visual Assets.** Generate custom, high-fashion editorial imagery tailored to the exact art direction, lighting, aspect ratios, and text-overlay negative-space needs of every hero, card, collage, and blog post. Zero broken images (`naturalWidth === 0`) and zero reused duplicate photos side-by-side in the same grid.
-5. **Mandatory Side-by-Side Live QA Verification.** After building, run a live production build + real Chrome verification (Desktop `1440×900` + Mobile `390×844`) directly comparing the reference site vs the built site, fix **every** P0/P1/P2 visual, metadata, layout, or motion discrepancy, rebuild, and re-verify before delivering.
-
----
-
-## 2. Phase 1 — Exhaustive Reference Site Study (Before Coding)
-
-Use the browser agent to inspect the reference URL across **Desktop (`1440×900`)** and **Mobile (`390×844`)** and produce a complete technical specification covering 4 areas:
-
-### A. Global Design System Extraction
-- Extract exact `:root` CSS variables and computed hex/RGBA colors:
-  - Primary brand, secondary accent, dark ink, warm/soft alternating section washes, muted body text, hairline dividers, floating CTA/WhatsApp colors.
-  - Exact multi-stop linear/radial gradient scrims on heroes, cards, banners, and closing CTAs.
-- Extract typography system:
-  - Exact display serif & UI sans-serif families, weights, styles (normal + italic), `clamp()` responsive sizes, line-heights, letter-spacing, eyebrow styles (`uppercase`, tracking, ornament icons), and button styles (sharp rectangular vs rounded pills with circular arrow badges).
-- Document global chrome:
-  - Top utility announcement bar (desktop vs compact mobile text).
-  - Header/Navbar height, transparent hero state vs scrolled sticky glass state, logo color swap (light ↔ brand), active underline behavior, headroom auto-hide scroll threshold, mobile slide-in drawer, and fixed mobile bottom app bar (if present).
-  - Footer columns, oversized background watermark motifs, legal disclaimer bar, and floating widgets (WhatsApp / chat / back-to-top).
-
-### B. Complete Sitemap & Section-by-Section Architecture
-- Crawl the navbar, dropdowns, homepage links, footer, and XML sitemap (if accessible) to list **every internal route**.
-- For **every page**, scroll top-to-bottom and record:
-  - Exact section order, background alternation rhythm, and grid geometry (e.g. `12-column 2+3+3 bento`, `60/40 split`, `1.1fr / 0.9fr asymmetric`, `50/50 split`, `3-column hairline grid`).
-  - Every interactive feature: live search inputs, category/subcategory filter tabs, "Show All / Show Fewer" pagination, goal-chip jump-and-filter triggers, browser Geolocation "Nearest to Me" Haversine distance sorting, inline expanding map accordions, pre-selected booking modals, pre-selected enquiry dropdowns via URL query params, and video/showreel lightboxes.
-  - Exact data counts (e.g., total services, total branches, total articles) so stats, directories, and SEO descriptions match 100%.
-
-### C. Verbatim Code-Level Animation & Hover Extraction (Critical!)
-Inspect `document.styleSheets`, theme stylesheets, and theme JS files to extract **exact code mechanics**:
-- **Every `@keyframes` block:** e.g. Hero Ken Burns zoom-out (`scale: 1.16 → 1`), floating decorative rings/halos, split-line masked text rise (`translateY(105%) → none`), `fadeUp`, scroll cue pulse, infinite marquee ticker, modal entrance, and native `@view-transition { navigation: auto }`.
-- **Every `:hover` & `:focus` rule:**
-  - Buttons: color shift, lift (`translateY(-2px)`), elevation shadow, **diagonal glass sheen sweep** (`::after` `skewX(-20deg)` sweeping `-125% → 125%`), and **magnetic pointer pull** using CSS individual `translate` (`dx * 0.18, dy * 0.28`) so it composes cleanly alongside `transform`.
-  - Cards: 3D perspective tilt (`perspective(900px) rotateX(-y*3deg) rotateY(x*3deg) translateY(-3px)`), image zoom/rotate (`scale(1.08) rotate(0.3deg)`), elevation shadows, parent-hover child-CTA inversions (e.g. hovering a card flips its inner outline pill button to solid brand fill), and hairline cell tint + lift.
-- **Every Scroll-Linked Formula (`requestAnimationFrame`, `{ passive: true }`):**
-  - Top scroll progress hairline (`0% → 100%`).
-  - Hero scroll-out progress CSS variable (`--hp: 0 → 1`) driving simultaneous hero copy fade + upward glide.
-  - Pinned/sticky immersive stages (`200vh+`, `--ip: 0 → 1`) driving simultaneous background zoom-out, dynamic darkening vignette, copy glide, and display `letter-spacing` compression.
-  - Element scroll parallax (`data-parallax` factors on desktop `>= 941px`).
-- **Every `IntersectionObserver` Trigger:**
-  - Staggered reveals (`.reveal → .visible`) with exact threshold/offset.
-  - Split-line masked headings (`.split-mask > .split-line`).
-  - Rounded-inset `clip-path` image curtain wipes (`inset(5% round 16px) → inset(0)` + inner `img scale: 1.08 → 1`).
-  - Scroll-triggered numeric count-up counters (`1600ms` cubic ease-out).
-
-### D. Imagery & Art Direction Inventory
-- List every unique image slot needed (heroes, service categories, collages, spotlights, founders/team, business/franchise paths, seasonal offers, blog articles).
-- Note exact framing needs: e.g., **dark negative space on the left third** for white hero typography, **headroom clearance (`object-[center_18%]`)** for portraits, and **distinct visuals** per card so adjacent cards never repeat the same photo.
+- **Reference Website URL:** `<PASTE_REFERENCE_URL_HERE>`
+- **New Business Name & Location:** `<e.g. Salon Aura — Kurunegala, Sri Lanka>`
+- **Business Niche / Extra Info (Optional):** `<e.g. Unisex Salon, Bridal & Beauty Academy / specific services, courses, or printed prices if you have them>`
+- **Color Palette Preference (Optional):** `<Leave blank to let the agent design an elevated, niche-matched luxury palette — or specify exact colors>`
+- **Deploy to GitHub & Vercel?** `Yes` *(default — creates repo, pushes code, deploys live to Vercel)*
+- **Tech Stack:** `Next.js (App Router) + TypeScript + Tailwind CSS + Lucide Icons` *(default)*
 
 ---
 
-## 3. Phase 2 — Project Scaffolding & Visual Asset Generation
+## 1. Non-Negotiable Core Rules for the AI Agent
+
+1. **NEVER guess CSS, layouts, or animations from screenshots alone.** Inspect the live reference URL in Chrome AND extract exact stylesheet rules (`style.css` / computed styles) and JS motion code (`site.js` / inline scripts) before writing code.
+2. **Real Business Research First.** Search the web for the user's target business (address, branches, phone/WhatsApp, hours, services/academy, social presence, Google Maps coordinates) and integrate all verified real facts into the site. Clearly tell the user at the end which facts came from real search results vs which fields used clean placeholders (e.g., if printed prices/email weren't publicly listed).
+3. **100% Sitemap, Animation & Mouse-Hover Parity.** Replicate **every single page, dynamic subpage, modal, drawer, filter, search directory, accordion, map, form, `@keyframes`, `:hover` effect, pointer interaction, and scroll-driven CSS variable** from the reference site — zero placeholder dead links.
+4. **Desktop + Portrait-Mobile Art Direction.** Generate cohesive bespoke photography for **both desktop landscape AND mobile `3:4` portrait heroes/key cards** so mobile phones never slice faces or overlay text across eyes.
+5. **Zero-Warning Build + 4-Viewport Live Chrome QA.** Verify in Chrome at **`375×812` (compact phone)**, **`390×844` (standard phone)**, **`768×1024` (tablet)**, and **`1440×900` (desktop)** — fixing 100% of P0/P1/P2 visual, layout, accessibility, and motion gaps before shipping.
+6. **Full Delivery Pipeline.** Initialize Git with clean `.gitignore`, create a GitHub repository, push to `main`, deploy to Vercel Production, and verify the live `.vercel.app` URL returns **HTTP 200** with **0 console errors**.
+
+---
+
+## 2. Phase 1 — Deep Reference Study + Real Business Research
+
+### A. Exhaustive Reference Website Study (Browser Agent)
+Inspect the reference URL at Desktop (`1440×900`) and Mobile (`390×844`) and extract:
+1. **Design System Tokens:** Exact `:root` variables, color hierarchy, typography families/weights/italics/`clamp()` scale, eyebrow styles, button geometry (sharp CTAs vs rounded pill buttons with arrow circles), card arch radii, gradients, scrims, shadows, header/topbar/drawer/bottom-bar behavior, and footer layout.
+2. **Complete Sitemap & Section Blueprint:** Crawl navbar, dropdowns, homepage buttons, footer, and XML sitemap to map **every internal route** and section-by-section grid geometry (e.g., `12-column 2+3+3 bento`, `60/40`, `1.1fr / 0.9fr`, `50/50`, `3-col hairline grids`), plus all interactive tools (search, filters, goal chips, geolocation "Nearest to Me", inline map accordions, booking/enquiry modals).
+3. **Verbatim Code-Level Motion & Hover Extraction:** Read live `document.styleSheets` / `style.css` / `site.js` to capture:
+   - Every `@keyframes` block (Ken Burns hero zoom-out, floating orbital/ambient rings, `fadeUp`, masked `lineUp`, scroll cue pulse, infinite marquee, modal entrance, native `@view-transition { navigation: auto }`).
+   - Every `:hover` & `:focus` rule: button fill shifts, `-2px` lift, elevation shadow, **diagonal glass sheen sweep (`::after` `skewX(-20deg)`)**, **magnetic pointer pull (`style.translate` using `(dx*0.18, dy*0.28)`)**, **3D perspective card tilt (`perspective(900px) rotateX(-y*3deg) rotateY(x*3deg) translateY(-3px)`)**, card image zoom+rotate (`scale(1.08) rotate(0.3deg)`), parent-hover child-CTA inversion (hovering a card flips its inner outline pill button to solid brand fill), hairline cell wash + lift.
+   - Every `requestAnimationFrame` scroll-driven formula: top glowing scroll progress bar, hero scroll-out (`--hp: 0 → 1` fading + gliding copy upward), pinned immersive sticky stage (`210vh`, `--ip: 0 → 1` driving simultaneous bg zoom-out `1.28→1`, dynamic darkening vignette, copy glide, and monumental `letter-spacing` compression `+0.08em→-0.02em`), desktop parallax factors, and `IntersectionObserver` triggers (staggered `.reveal`, split-line `.split-mask`, rounded-inset `clip-path` `.wipe → .wipe.in` image curtains, and `1600ms` cubic ease-out SSR-safe counters).
+
+### B. Real Target Business Discovery (`search_web`)
+Search for `"<New Business Name>" <Location> address phone hours facebook instagram reviews`:
+- Collect verified branch addresses, exact road names, landline/mobile/WhatsApp numbers, Google Maps coordinates, core services/specialties/academy/sub-brands, and real social profiles.
+- Evaluate if public high-res photos exist; if not (or if watermarked/low-res), generate cohesive bespoke editorial photography while informing the user where they can drop in real studio photos (`public/images/`).
+
+### C. Elevated Niche-Matched Color Palette Design
+Unless the user explicitly requests the exact reference colors, design a **timeless, elevated luxury palette** tailored to the target business's niche and photography warmth:
+- *Example Luxury Salon / Bridal / Hospitality Palette:*
+  - `--ink: #1b1512` (Obsidian Espresso)
+  - `--aub: #3d241c` / `--aub-deep: #261510` (Deep Velvet Espresso / Dark Truffle — primary dark brand)
+  - `--purple: #9e7342` / `--champ: #c59b5f` (Burnished Antique Champagne Gold — luminous accent)
+  - `--plum: #1e1410` (Velvet Cacao — footer & marquee)
+  - `--lav: #f5efe7` / `--warm: #fcf9f5` (Cashmere Sand & Silk Alabaster — alternating light washes)
+  - `--orchid: #e3c79e` (Champagne Pearl — dark-surface highlight)
+  - `--line: #e2d6c8` / `--muted: #6e625b` (Champagne Travertine & Warm Taupe)
+- Harmonize **every** token consistently: scroll progress bar, hero scrims, floating orbital halo, closing CTA glow, custom SVG logo (`BrandLogo.tsx`), `src/app/icon.svg` favicon, `::selection`, and custom scrollbar!
+
+---
+
+## 3. Phase 2 — Scaffolding & Bespoke Desktop + Portrait-Mobile Imagery
 
 ### Project Setup
-1. Initialize a clean **Next.js (App Router) + TypeScript + Tailwind CSS + Lucide Icons** workspace (`package.json`, `tsconfig.json`, `next.config.ts`, `postcss.config.mjs`).
-2. **Custom SVG Favicon (`src/app/icon.svg`):** Always create a crisp branded SVG favicon so `/favicon.ico` never triggers a `404` console error.
-3. **Reliable Font Loading:** Load Google Fonts cleanly via `<link>` in `src/app/layout.tsx` (matching exact display serif + body sans weights & italics) and add `suppressHydrationWarning` on `<html>` (prevents hydration warnings caused by user Chrome extensions).
-4. **Accessibility Baseline:** Include `<a href="#main-content" className="skip-link">Skip to content</a>` and `<main id="main-content">`.
+1. Initialize clean **Next.js (App Router) + TypeScript + Tailwind CSS + Lucide Icons** (`package.json`, `tsconfig.json`, `next.config.ts`, `postcss.config.mjs`, clean `.gitignore`).
+2. Create a custom branded SVG favicon at **`src/app/icon.svg`** (prevents `/favicon.ico` 404s).
+3. Load Google Fonts via `<link>` in `src/app/layout.tsx` (e.g., high-contrast display serif like `Cormorant Garamond` + `Playfair Display` paired with `Manrope`), include `suppressHydrationWarning` on `<html>`, `<a href="#main-content" className="skip-link">Skip to content</a>`, `<main id="main-content">`, and complete **OpenGraph + Twitter Card + `metadataBase`** metadata (zero Next.js build warnings!).
 
-### Image Generation Best Practices
-- Generate images in **controlled batches of 2–3 parallel calls** (avoids transient API capacity 503 bursts).
-- Enforce consistent art direction across all prompts: matching architectural palette, lighting warmth, wardrobe/brand accents, photorealistic editorial look, and **explicitly zero text, zero watermarks, zero logos**.
-- Copy all generated assets cleanly into `public/images/<semantic-name>.jpg` and verify file existence and byte sizes.
+### Bespoke Image Generation Strategy
+- Generate in **batches of 2–3 parallel calls** (avoids transient 503 capacity bursts).
+- **Desktop Wide (`16:9` / `4:3`) Images:** Compose hero banners with dark moody negative space on the left third for crisp white typography; give every category card its own distinct photograph (never duplicate photos across adjacent cards).
+- **Bespoke Portrait Mobile (`3:4`) Images (Mandatory for Main Hero & Key Portrait Heroes/Arch Cards!):**
+  - Compose with main subjects cleanly centered in the **upper 55%** with generous top headroom (for arch curves) and smooth dark atmospheric shadow across the **lower 45%** so mobile headlines + full-width CTAs NEVER overlap faces!
+  - Save as `public/images/hero-home-mobile.jpg`, `public/images/service-<key>-mobile.jpg`, etc., and swap cleanly via responsive `mobileSrc` (`<img className="md:hidden">` + `<img className="hidden md:block">`).
+- Explicitly enforce **zero text, zero logos, zero watermarks** in every image prompt.
 
 ---
 
-## 4. Phase 3 — Data Architecture, Components & Complete Pages
+## 4. Phase 3 — Data Architecture, Motion Engine & Complete Pages
 
-### Structured TypeScript Data Layer (`src/data/`)
-- `brand.ts` — Brand tokens, hotlines, WhatsApp deep-link builder, navigation links, marquee items, and synced company stats.
-- `services.ts` (or primary catalog) — Complete structured catalog with categories, subcategories, goal-chip keywords, published pricing, and curated homepage highlights. **Ensure counts match 100% everywhere** (hero, counters, directory count, meta descriptions).
-- `locations.ts` — Full branch/location directory with real coordinates (`lat`, `lng`), **Haversine distance helper**, nearest-neighbor finder, Google Maps embed & directions URLs.
-- `offers.ts` / `blog.ts` — Full campaign offers, tiered pricing spotlights, and complete long-form editorial articles with categories, read times, key takeaways, and inline booking callouts.
+### Structured TypeScript Data (`src/data/`)
+- `brand.ts`: Verified business name, tagline, flagship address, real hotlines/WhatsApp numbers, WhatsApp deep-link builder, navigation items, marquee terms, and **100% synced company stats** (matching actual branch count & exact catalog item count everywhere!).
+- `services.ts` (or primary offerings catalog): Full structured categories, subcategories, goal chips (making sure every goal chip actually matches real rows in that category!), `mobileImage` paths, published pricing, and homepage highlights.
+- `locations.ts`: Real verified business locations with accurate coordinates (`lat`, `lng`), Haversine distance calculator, nearest-neighbor finder, Google Maps embed & directions URLs.
+- `offers.ts` / `blog.ts` / `academy.ts` (if applicable): Campaigns, tiered spotlights, long-form editorial articles, or academy/course listings.
 
-### Reusable Motion Engine (`src/components/MotionPrimitives.tsx`)
-Build and wire these core primitives across all pages:
-1. `GlobalMotionEngine` — Global fine-pointer magnetic pull (`style.translate`) on every `.btn` and `.pill-btn`, automatically resetting on pointer exit and scroll.
-2. `ScrollProgressBar` — `requestAnimationFrame` synced glowing top progress bar.
-3. `HeroScrollStage` — Drives `--hp` (`0.000 → 1.000`) on `.home-hero`.
-4. `ImmersiveVisionStage` — Drives `--ip` (`0.000 → 1.000`) across sticky `210vh` pinned sections.
-5. `SplitHeading` — Masked line-by-line upward reveal with per-line stagger (`0.11s`).
+### Complete Motion Engine (`src/components/MotionPrimitives.tsx`)
+1. `GlobalMotionEngine` — Global fine-pointer magnetic follow (`style.translate`) on every `.btn` & `.pill-btn`, resetting on pointer leave & scroll.
+2. `ScrollProgressBar` — `requestAnimationFrame` glowing top progress bar.
+3. `HeroScrollStage` — Drives `--hp` (`0.000 → 1.000`) for hero scroll-out fade & glide.
+4. `ImmersiveVisionStage` — Drives `--ip` (`0.000 → 1.000`) across `210vh` pinned sticky stages (zoom-out + vignette + copy glide + letter-spacing compression).
+5. `SplitHeading` — Masked line-by-line upward reveal (`0.11s` stagger).
 6. `Reveal` — Staggered `translateY(32px) scale(0.985) → none` reveal.
 7. `WipeReveal` — Rounded-inset `clip-path` image curtain reveal + `img scale: 1.08 → 1`.
-8. `TiltCard` — Live 3D perspective tilt on fine-pointer hover.
-9. `ParallaxImage` — Desktop `translate3d` scroll parallax + Ken Burns animation support.
-10. `CountUpNumber` — **Renders final target value on SSR/initial HTML** (for SEO & pre-scroll integrity), then animates `0 → target` (`1600ms` cubic ease-out) once scrolled into view.
+8. `TiltCard` — Live 3D perspective pointer tilt on fine-pointer devices.
+9. `ParallaxImage` — Desktop `translate3d` parallax + Ken Burns animation + optional `mobileSrc` portrait swap.
+10. `CountUpNumber` — **SSR renders final target value** (SEO & pre-scroll integrity), then animates `0 → target` (`1600ms` cubic ease-out) on scroll intersection.
 
-### Per-Route SEO Metadata Rule
-- **Every single route** (including `"use client"` pages via sibling `layout.tsx` metadata exports) MUST have its own unique `<title>` and `<meta name="description">`.
-- For dynamic SSG routes (`/locations/[slug]`, `/blog/[slug]`), implement `generateStaticParams()` and clean deduplicated `generateMetadata()` titles.
-
----
-
-## 5. Phase 4 — Mandatory UI, CSS & Responsive Engineering Safeguards
-
-Apply these exact safeguards during implementation to prevent the most common subtle UI bugs:
-
-1. **Zero Serif Descender Clipping on Masked Split Headings:**
-   ```css
-   .split-mask {
-     display: block;
-     overflow: hidden;
-     padding-bottom: 0.14em;
-     margin-bottom: -0.14em;
-   }
-   ```
-2. **Never Override Tailwind v4 `@layer utilities` Margins:** Do NOT put unlayered `margin: 0;` on utility-decorated heading classes like `.display` or `.lead` (which would break `mt-3`, `mt-5`, etc.).
-3. **Zero Right-Edge Dark Strip on Oversized Parallax Backgrounds:** Always set `max-width: none !important;` on `.hero-bg` (`width: 108%; inset: -4%`) so base `img { max-width: 100%; }` never clamps it.
-4. **Zero Hover Lag on Staggered Revealed Elements:**
-   ```css
-   .reveal.visible:hover,
-   .reveal.visible > *:hover {
-     transition-delay: 0s !important;
-   }
-   ```
-5. **No Double `×` Clear Icons on `<input type="search">`:**
-   ```css
-   input[type="search"]::-webkit-search-cancel-button,
-   input[type="search"]::-webkit-search-decoration {
-     -webkit-appearance: none;
-     appearance: none;
-   }
-   ```
-6. **Prevent Accordion/Map Expansion from Stretching Neighbor Grid Cards:** Always add `items-start` (`align-items: start`) to multi-column card grids containing expandable inline maps or accordions.
-7. **Single-Row Action Pills & Inverted Arch Clearance:**
-   - Keep card pill buttons compact (`whitespace-nowrap`, `flex-nowrap`) so primary + secondary pills sit cleanly on ONE row at both `1440px` and `390px`.
-   - On bottom-rounded inverted-arch cards (`border-radius: 6px 6px 140px 140px`), add generous bottom/left inner padding (`px-6 pb-8 sm:px-9 sm:pb-10`) so curved edges never graze the bottom button.
-8. **Active Parent Nav Highlighting:** Highlight the parent nav link (e.g. `SERVICES`) whenever the user visits any child category route (`/hair`, `/skin`, `/nails`, etc.), and auto-reveal the headroom sticky navbar on keyboard `focusin`.
-9. **Mobile Viewport (`390×844`) Hygiene:**
-   - Ensure zero horizontal overflow (`scrollWidth <= innerWidth`).
-   - Fit top utility bar on one unclipped line (shorter mobile label + tighter letter-spacing `< 640px`).
-   - Lift hero scroll cue (`bottom: 74px`) so it sits cleanly above any fixed 5-slot mobile bottom bar.
-   - Add `lg:pr-40` clearance on the desktop footer legal bar so floating bottom-right WhatsApp pills never cover footer text.
-10. **Full `prefers-reduced-motion: reduce` Support:** Disable Ken Burns, floating animations, marquee scroll, clip-path hides, and scroll transforms cleanly for users preferring reduced motion.
+### Per-Route SEO & Static Generation
+- Add unique `<title>` and `<meta name="description">` on **every single route** (including `"use client"` routes via sibling `layout.tsx` metadata exports).
+- Implement `generateStaticParams()` and clean deduplicated titles on all dynamic routes (`/locations/[slug]`, `/blog/[slug]`, etc.).
+- Create a bespoke editorial **`src/app/not-found.tsx`** 404 page matching the brand's wash, watermark, and typography.
 
 ---
 
-## 6. Phase 5 — Mandatory 2-Pass Build & Side-by-Side Live QA Protocol
+## 5. Phase 4 — Mandatory CSS, Mobile (`375px`) & Luxury UI Micro-Craft Safeguards
 
-Before presenting the finished site to the user, ALWAYS execute these steps:
+Apply ALL 15 proven safeguards on the first pass so zero subtle UI bugs ever appear:
 
-1. **Clean Production Build:** Run `npm run build` and verify **0 TypeScript errors, 0 ESLint errors, and all static/SSG routes generated cleanly**.
-2. **Clean Server Startup:** Kill any stale process holding the target port (`3000`), then start `npm run start -- -p 3000`.
-3. **Pass 1 — Forensic Side-by-Side Chrome Audit (`Reference URL` vs `http://localhost:3000`):**
-   - Compare Desktop (`1440×900`) and Mobile (`390×844`) across Homepage + every inner page.
-   - Actively test:
-     - All interactive filters, search queries, goal chips, "Nearest to Me", inline map expand, pre-selected booking modal, pre-selected franchise/contact form, video/film modal, and mobile slide-in drawer.
-     - Live CSS/DOM inspection of animations (`--hp` on scroll, `--ip` through pinned sections, Ken Burns running, `.wipe → .wipe.in`, magnetic `style.translate`, 3D tilt `style.transform`, diagonal sheen `::after`, card hover lifts & button flips, glowing scroll progress bar).
-     - Asset health: **0 broken images**, **0 404 requests**, **0 application console errors**, **unique `<title>` on every page**.
-4. **Pass 2 — Fix & Re-Verify:** Fix every P0, P1, and P2 finding, re-run `npm run build`, cleanly restart port `3000`, and run a final Chrome verification confirming **100% PASS** with zero regressions.
+1. **Tailwind v4 `@layer base` Golden Rule (CRITICAL!):** Always wrap base element resets (`*`, `html`, `body`, `a`, `img`, `button/input`) inside `@layer base { ... }` in `globals.css`. Unlayered `img { display: block; }` overrides Tailwind v4 `@layer utilities` and silently breaks `.hidden md:block` / `.md:hidden` responsive image swaps!
+2. **Never Override Tailwind Margin Utilities:** Never put unlayered `margin: 0` on `.display` or `.lead` classes that use `mt-*`.
+3. **Zero Serif Descender Clipping (All Viewports):**
+   ```css
+   .split-mask { display: block; overflow: hidden; padding-bottom: 0.22em; margin-bottom: -0.22em; }
+   ```
+4. **Zero Right-Edge 4% Strip on Parallax Backgrounds:** Always apply `max-width: none !important;` on `.hero-bg` (`width: 108%; inset: -4%`).
+5. **Instant Hover After Stagger Reveal:**
+   ```css
+   .reveal.visible:hover, .reveal.visible > *:hover { transition-delay: 0s !important; }
+   ```
+6. **Zero Double `×` Clear Icons on `<input type="search">`:** Hide `::-webkit-search-cancel-button`.
+7. **Zero Neighbor Card Stretch on Expandable Maps/Accordions:** Always put `items-start` on multi-column grids containing inline accordions/maps.
+8. **Zero Horizontal Scrollbar or Clipping on `375px` Card Pills:** Never use `overflow-x-auto` on card action pill rows — use `flex-wrap` with compact `< 420px` padding (`px-3 text-[9px]`), plus extra bottom/left inner padding (`px-5 pb-8 sm:px-8 sm:pb-10`) on bottom-rounded inverted-arch cards.
+9. **Mobile Hero Portrait Clearance (`< 768px`):** Align hero copy to the lower dark scrim zone (`align-items: flex-end`, `padding-top: 230px` on main hero, `pt-60` on portrait inner heroes), use bottom-to-top dark scrims, hide `.scroll-cue` on `< 768px` so it never collides with buttons, and stack mobile CTA pairs cleanly (`w-full sm:w-auto`).
+10. **Mobile Cinema Lightbox & Video Posters (`375px`):** Stack lightbox modals cleanly on `< sm` (top bar above, `4:3` image canvas middle, caption + controls dock BELOW) so controls never overlap text/faces; keep inline poster play pills compact on `< sm`.
+11. **40px+ Mobile Touch Targets & Clean Micro-Actions:** Hide inline middot separators on mobile (`hidden sm:inline`), render `min-h-[40px]` tactile tap chips on branch cards/links, equalize 2-col mobile grid chip heights (`h-full`), shorten input placeholders so zero placeholders truncate at `375px`, and cap mobile embedded map heights (`h-[300px] sm:h-[420px]`).
+12. **Tablet (`768×1024`) Editorial Balance:** Use `md:grid-cols-2 lg:grid-cols-12` / `md:grid-cols-2 lg:grid-cols-3` on category/bento grids so `768px` tablet renders balanced 2-column layouts instead of stretched single columns.
+13. **Active Parent Nav & Keyboard A11y:** Highlight parent nav links (`SERVICES`) on child routes (`/hair`, `/skin`, etc.); close Mobile Drawer & Modals via `Escape`; reveal headroom sticky navbar on `focusin`; link **every** form `<label htmlFor>` to its input `id` + `autoComplete`.
+14. **Luxury Micro-Craft & Clean Footer:** Add brand `::selection`, refined slim desktop scrollbar, crisp `:focus-visible` ring, subtle desktop **Scroll-to-Top (`↑`)** button above floating WhatsApp/chat pills (`scrollY > 700`), `lg:pr-40` footer clearance, clean arrow-free footer links (`Find a salon`, `Facebook`, `Instagram`, `TikTok`, `YouTube`), and full `prefers-reduced-motion: reduce` support.
+15. **Clean Port Restarts:** Before running `npm run start -- -p 3000`, always kill any stale Node process listening on port `3000` so QA always tests the freshest production build.
 
 ---
 
-## 7. Quick Copy-Paste Prompt for Future Projects
+## 6. Phase 5 — Mandatory 4-Viewport Live Chrome QA Protocol
 
-Whenever you want to reuse this playbook for a brand-new website, just attach `WEBSITE_REBUILD_BLUEPRINT.md` and send:
+1. **Zero-Warning Production Build:** Run `npm run build` and verify **0 TypeScript errors, 0 ESLint errors, 0 Next.js metadata warnings**, and all static/SSG routes built cleanly.
+2. **Start Fresh Production Server** on `http://localhost:3000`.
+3. **Pass 1 — Forensic Chrome Inspection Across 4 Viewports (`1440×900`, `768×1024`, `390×844`, `375×812`):**
+   - Compare Homepage + every inner page side-by-side against the reference site.
+   - Verify live CSS/DOM motion: Ken Burns running, `--hp` updating on scroll, `--ip` zooming + tightening `letter-spacing` through pinned stage, `.wipe.in` curtains unfolding, magnetic button `style.translate`, diagonal sheen `::after`, 3D tilt `style.transform`, parent-hover pill inversions, glowing scroll progress bar, and animated modals.
+   - Verify `375×812` mobile perfection: portrait mobile heroes actually visible (not covered by desktop images!), zero face slicing, zero scrollbars/clipped pills, zero overlapping modal controls, zero dangling middots, zero truncated placeholders, zero horizontal overflow, zero broken images, zero 404s, zero console errors, unique `<title>` on every route.
+4. **Pass 2 — Fix Every P0/P1/P2 Finding, Rebuild & Re-Verify 100% PASS.**
+
+---
+
+## 7. Phase 6 — GitHub Repository Creation, Push & Live Vercel Deployment
+
+1. **Clean Git Initialization & Commit:**
+   - Ensure `.gitignore` excludes `node_modules/`, `.next/`, `.env*`, and build artifacts.
+   - Run `git init -b main`, `git add -A`, and create a clean commit.
+2. **Create GitHub Repository & Push:**
+   - Create a new empty Public GitHub repository (`<business-slug>`) via `gh` CLI or Chrome (`https://github.com/new` if signed in; pause cleanly for user sign-in if needed — never bypass auth).
+   - Add remote (`git remote add origin https://github.com/<user>/<repo>.git`) and `git push -u origin main`.
+3. **Deploy to Vercel Production (`https://vercel.com/new`):**
+   - Import the pushed GitHub repository on Vercel (Next.js auto-detected, zero manual build config needed).
+   - If Vercel prompts for GitHub App repository permission or email 2FA identity verification, pause clearly and guide the user through the 1-click confirmation in Chrome, then resume in the same tab.
+   - Monitor the build to completion, open the live `.vercel.app` production URL in Chrome, confirm **HTTP 200** + **0 console errors** + clean visual render, and deliver:
+     - **Live Production URL (`https://<project>.vercel.app/`)**
+     - **GitHub Repository URL**
+     - **Transparent Real-vs-Placeholder Data Summary**
+
+---
+
+## 8. Quick Copy-Paste Prompt for Future Projects
+
+Attach `WEBSITE_REBUILD_BLUEPRINT.md` in any new chat and send ONLY this:
 
 ```text
-Attached WEBSITE_REBUILD_BLUEPRINT.md eke thiyena complete 5-phase engineering playbook eka 100% follow karala,
-me reference website eka: <PASTE_TARGET_URL_HERE>
-new brand name: <YOUR_BRAND_NAME>
-saha current workspace eke Next.js + TypeScript + Tailwind CSS walin 100% complete site ekak build karanna.
+Attached WEBSITE_REBUILD_BLUEPRINT.md (v2.0) eke thiyena complete 6-phase playbook eka 100% follow karala aluth website ekak develop karala live deploy karala denna:
 
-Every single page, exact CSS & JS animations, mouse hover effects, scroll effects, bespoke generated images,
-SEO metadata, desktop + mobile responsive polish, saha live Chrome side-by-side QA verification okkoma karala
-zero UI issues ekka production-ready site ekak denna.
+- Reference Website URL: <PASTE_REFERENCE_URL_HERE>
+- New Business Name & Location: <YOUR_BUSINESS_NAME_AND_CITY>
+- Extra Business Details / Preferences (Optional): <ANY_SPECIFIC_SERVICES_COURSES_OR_COLOR_PREFERENCE>
+
+Reference site eke every page, exact CSS & JS animations, mouse hover effects, saha scroll choreography study karala,
+aluth business eke real Google search details & elevated luxury color theme ekak add karala,
+desktop + portrait-mobile (3:4) bespoke images generate karala,
+375px / 390px / 768px / 1440px live Chrome QA verify karala zero UI issues ekka,
+GitHub repo ekak create karala push karala, Vercel eke live deploy karala final live URL eka denna.
 ```
