@@ -585,6 +585,9 @@ export default function HomePage() {
                     READ OUR STORY <ArrowUpRight className="w-3.5 h-3.5" />
                   </Link>
                 </MagneticWrap>
+                <Link href="/academy" className="btn btn-outline">
+                  SALON AURA ACADEMY <ArrowUpRight className="w-3.5 h-3.5" />
+                </Link>
                 <button type="button" onClick={openFilm} className="btn btn-outline">
                   <Play className="w-3.5 h-3.5 fill-current" /> WATCH OUR CORPORATE VIDEO
                 </button>

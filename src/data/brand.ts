@@ -23,6 +23,7 @@ export const NAV_ITEMS = [
   { label: "Services", href: "/services" },
   { label: "Offers", href: "/offers" },
   { label: "Bridal", href: "/bridal" },
+  { label: "Academy", href: "/academy" },
   { label: "Locations", href: "/locations" },
   { label: "Franchise", href: "/franchise" },
   { label: "Our Story", href: "/our-story" },

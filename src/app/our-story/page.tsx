@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import { Play } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, Play } from "lucide-react";
 import { useAppModal } from "@/components/AppContext";
 import { BrandWatermark } from "@/components/BrandLogo";
 import {
@@ -95,11 +96,16 @@ export default function OurStoryPage() {
               that quiet confidence is the real craft.&rdquo;
             </blockquote>
             <p className="lead">
-              Across every Aura salon, we pair timeless Sri Lankan hospitality with modern
-              global hair and skin science. Every stylist trains through our internal craft
-              standards, every tool follows medical-grade sanitisation, and every service
-              carries an honest published price before we begin.
+              Across every Salon Aura studio in Kurunegala, we pair timeless Sri Lankan
+              hospitality with modern global hair and skin science. Every stylist trains
+              through Salon AURA Academy standards, every tool follows strict sanitisation,
+              and every service carries an honest published price before we begin.
             </p>
+            <div className="pt-2">
+              <Link href="/academy" className="btn btn-aub">
+                EXPLORE SALON AURA ACADEMY <ArrowUpRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>

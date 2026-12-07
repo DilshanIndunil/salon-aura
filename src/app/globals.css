@@ -356,7 +356,7 @@ input[type="search"]::-webkit-search-decoration {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 26px;
+  gap: 20px;
 }
 
 .nav-link {
