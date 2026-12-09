@@ -131,7 +131,7 @@ export function HeroScrollStage({
   );
 }
 
-/* 3. Immersive Pinned Vision Stage (Drives exact --ip 0.000 -> 1.000 CSS variable) */
+/* 3. Immersive Pinned Vision Stage (Drives --ve entrance 0->1 AND --ip pinned progress 0->1) */
 export function ImmersiveVisionStage({
   children,
 }: {
@@ -143,6 +143,7 @@ export function ImmersiveVisionStage({
     const el = ref.current;
     if (!el) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      el.style.setProperty("--ve", "1");
       el.style.setProperty("--ip", "1");
       return;
     }
@@ -153,9 +154,17 @@ export function ImmersiveVisionStage({
       const node = ref.current;
       if (!node) return;
       const r = node.getBoundingClientRect();
-      const total = node.offsetHeight - window.innerHeight;
-      const p = total > 0 ? Math.max(0, Math.min(1, -r.top / total)) : 1;
-      node.style.setProperty("--ip", p.toFixed(3));
+      const vh = window.innerHeight || 900;
+
+      // --ve: smoothly reaches 1.0 BEFORE the section pins at top so text is 100% crisp white on arrival!
+      const ve = Math.max(0, Math.min(1, (vh * 0.82 - r.top) / (vh * 0.58)));
+
+      // --ip: smooth continuous zoom & letter-spacing progress across entry through sticky pin
+      const total = Math.max(1, node.offsetHeight - vh * 0.75);
+      const ip = Math.max(0, Math.min(1, (vh * 0.25 - r.top) / total));
+
+      node.style.setProperty("--ve", ve.toFixed(3));
+      node.style.setProperty("--ip", ip.toFixed(3));
     };
 
     const onScroll = () => {
